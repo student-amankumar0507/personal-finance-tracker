@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="{{url_for('static',filename='dashboard.css')}}"/>
+    <title>Personal Finance Tracker</title>
+</head>
+<body>
+    <div class="navbar">
+        <div class="navigation"><i class="fa-solid fa-building-columns"></i>Finance<a>Tracker</a></div>
+        <div class="navigation-bar">
+            <a href="/dashboard"><i class="fa-solid fa-home" style="color: rgb(39, 39, 208); padding-right: 20px; box-sizing: border-box;"></i>Dashboard</a>
+            <a href="/income"><i class="fa-solid fa-arrow-trend-up" style="color: green; padding-right: 20px; box-sizing: border-box;"></i>Income</a>
+            <a href="/expense"><i class="fa-solid fa-arrow-trend-down" style="color: red; padding-right: 20px; box-sizing: border-box;"></i>Expense</a>
+            <a href="/transaction"><i class="fa-solid fa-clock-rotate-left" style="color: rgba(255, 255, 0, 0.619); padding-right: 20px; box-sizing: border-box;"></i>History</a>
+            <a href="/report"><i class="fa-solid fa-chart-column" style="color: rgba(0, 225, 255, 0.619); padding-right: 20px; box-sizing: border-box;"></i>Report</a>
+            <a href="/logout"><i class="fa-solid fa-right-from-bracket" style="color: orange; padding-right: 20px; box-sizing: border-box;"></i>Logout</a>
+        </div>
+    </div>
+    <div class="main">
+        <h1>Welcome, {{ name }}👋</h1>
+        <h3>Here is your financial overview</h3>
+        <div class="box" style="background-image:url('static/images/green.jpeg'); background-repeat: no-repeat; background-size: cover;">
+            <div class="icon"><i class="fa-solid fa-arrow-trend-up" style="background: green;"></i>
+            <h3>Total Income</h3>
+            <h2>₹{{ total_income }}</h2>
+            <h4>This Month</h4>
+            </div>
+        </div>
+        <div class="box"style="background-image: url('static/images/red.jpeg'); background-repeat: no-repeat; background-size: cover;">
+            <div class="icon"><i class="fa-solid fa-arrow-trend-down" style="background: red;"></i>
+            <h3>Total Expense</h3>
+            <h2>₹{{ total_expense }}</h2>
+            <h4>This Month</h4>
+            </div>
+        </div>
+        <div class="box"style="background-image: url('static/images/blue.jpeg'); background-repeat: no-repeat; background-size: cover;">
+            <div class="icon"><i class="fa-solid fa-wallet" style="background: rgb(42, 97, 216);"></i>
+            <h3>Available Balance</h3>
+            <h2>₹{{ balance }}</h2>
+            <h4>This Month</h4>
+            </div>
+        </div>
+    </div>
+    <div class="quick"><h3>Quick Actions</h3>
+        <div class="box-bar" style="background-color: rgba(22, 175, 50, 0.5);"><a href="/income"><i class="fa-solid fa-circle-plus" style="color: green;"></i>Add Income</a></div>
+        <div class="box-bar" style="background-color: rgba(163, 32, 32, 0.5);"><a href="/expense"><i class="fa-solid fa-circle-minus" style="color: red;"></i>Add Expense</a></div>
+        <div class="box-bar" style="background-color: rgba(30, 50, 150, 0.5);"><a href="/transaction"><i class="fa-solid fa-list-ul" style="color: rgb(42, 97, 216);"></i>View History</a></div>
+    </div>
+    <div class="footer">&copy; 2026 Finance Tracker | All Rights Reserved</div>
+</body>
+</html>

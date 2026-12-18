@@ -1,0 +1,98 @@
+*{
+    margin: 0px;
+    margin-top: -0px;
+    font-family: arial;
+}
+body{
+    background-image: url(images/background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+form{
+    height: 500px;
+    width: 350px;
+    background-color: rgba(132, 156, 168, 0.1);
+    margin: 10% 40%;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.31);
+    padding-top: 20px;
+    padding-left: 25px;
+    box-sizing: border-box;
+}
+p{
+    padding-left: 50px;
+    font-size: 30px;
+    color:rgb(28, 77, 185);
+    box-sizing: border-box;
+}
+p i{
+    font-size: 30px;
+    color: rgb(28, 77, 185);
+    padding-right: 15px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+}
+.line{
+    height: 1.5px;
+    width:300px;
+    background-color: rgba(255, 255, 255, 0.116);
+    float: left;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+h4{
+    color: white;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+}
+.input-box{
+    height: 50px;
+    width: 300px;
+    float: left;
+    background-color: rgba(255, 255, 255, 0.1);
+    font-size: 20px;
+    padding-left: 10px;
+    padding-top: 10px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    border: 1px solid rgba(255, 255, 255, 0.116);
+    border-radius: 10px;
+}
+input{
+    height: 30px;
+    width: 80%;
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 15px;
+}
+.input-box i{
+    color: white;
+}
+button{
+    height: 50px;
+    width: 300px;
+    border: none;
+    background:linear-gradient( to right , rgba(149, 217, 193, 0.5) , rgb(54, 161, 66) , rgb(16, 149, 23),rgba(9, 191, 36, 0.967));
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+button i{
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+.back-home{
+    color: white;
+    text-decoration: none;
+    padding-left: 70px;
+    box-sizing: border-box;
+}
+.back-home i{
+    color: rgb(28, 77, 185);
+    padding-right: 30px;
+    box-sizing: border-box;
+}

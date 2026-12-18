@@ -1,0 +1,149 @@
+*{
+    margin: 0px;
+    margin-top: -0px;
+    font-family: arial;
+}
+body{
+    background-image: url(images/background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.navbar{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(1, 1, 12);
+    padding-left: 30px;
+    box-sizing: border-box;
+}
+.navigation{
+    color: white;
+    font-size: 25px;
+    float: left;
+    padding-top: 10px;
+    box-sizing: border-box;
+}
+.navigation a{
+    color: rgb(72 , 111 , 196);
+}
+.navigation i{
+    color: rgb(72 , 111 , 196);
+    font-size: 30px;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+.navigation-bar{
+    float: left;
+    padding-left: 630px;
+    padding-top: 15px;
+    box-sizing: border-box;
+}
+.navigation-bar a{
+    padding-right: 15px;
+    padding-left: 10px;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+.navigation-bar a i{
+    font-size: 20px;
+}
+h1{
+    color: white;
+    padding-left: 60px;
+    padding-top: 40px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+}
+h3{
+    color: rgba(255, 255, 255, 0.618);
+    padding-left:60px;
+    margin-bottom: 30px;
+    box-sizing: border-box;
+}
+.main{
+    height:450px;
+    width: 100%;
+    float: left;
+}
+.box{
+    height: 250px;
+    width: 450px;
+    float: left;
+    background-color: blue;
+    justify-content: space-evenly;
+    margin-left: 60px;
+    margin-right: -40px;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+.icon i{
+    height: 60px;
+    width: 60px;
+    border-radius: 10px;
+    font-size: 30px;
+    color: white;
+    padding: 14px;
+    display: inline-flex;
+    box-sizing: border-box;
+}
+
+.icon h3{
+    padding-left: 40px;
+    font-size: 20px;
+    display:inline-block;
+    box-sizing: border-box;
+}
+.icon h2{
+    font-size: 30px;
+    padding-left: 110px;
+    margin-top: -25px;
+    box-sizing: border-box;
+    display:block;
+    color: white;
+    margin-bottom: 10px;
+}
+.icon h4{
+    color: rgba(255, 255, 255, 0.618);
+    padding-left: 110px;
+    box-sizing: border-box;
+}
+.quick{
+    height: 270px;
+    width: 100%;
+    float: left;
+}
+.quick h3{
+    color: white;
+}
+.box-bar{
+    height: 100px;
+    width: 450px;
+    float: left;
+    margin-left: 60px;
+    margin-right: -40px;
+    border-radius: 10px;
+}
+.box-bar a{
+    text-decoration: none;
+    font-size: 25px;
+    padding-left: 120px;
+    box-sizing: border-box;
+    color: white;
+}
+.box-bar a i{
+    font-size: 30px;
+    padding-top: 30px;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+.footer{
+    height: 58px;
+    width: 100%;
+    float: left;
+    background-color: rgb(7, 7, 51);
+    color: rgba(255, 255, 255, 0.662);
+    padding: 20px 600px;
+    box-sizing: border-box;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="{{url_for('static',filename='register.css')}}"/>
+    <title>Personal Finance Tracker</title>
+</head>
+<body>
+    <form class="registerForm" action="/register" method="POST"><i class="fa-solid fa-circle-user"></i><p>Create Account</p><h5>Join us and take control of your finances</h5>
+    <div class="line"></div>
+    <h4>Full Name</h4>
+    <div class="input-box">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" placeholder="Enter Full Name" id="name" name="name"/>
+    </div>
+    <h4>Email</h4>
+    <div class="input-box">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" placeholder="Enter Your Email" id="email" name="email"/>
+    </div>
+    <h4>Password</h4>
+    <div class="input-box">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" placeholder="Enter Password" id="password" name="password"/>
+    </div>
+    <h4>Confirm Password</h4>
+    <div class="input-box">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" placeholder="Enter Confirm Password" id="ConfirmPassword" name="confirmpassword"/>
+    </div>
+    <button type="submit">Create Account</button>
+    <a class="line"></a>
+    <h5>Already have an account?<a href="/login">  Login</a> </h5>
+</form>
+    <script src="{{ url_for('static',filename='register.js')}}"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="{{url_for('static',filename='income.css')}}"/>
+    <title>Document</title>
+</head>
+<body>
+    <form id="incomeForm" action="/income" method="POST"><p><i class="fa-solid fa-wallet"></i>Add Income</p>
+    <div class="line"></div>
+    <h4>Income Amount</h4>
+    <div class="input-box">
+        <i class="fa-solid fa-indian-rupee-sign"></i>
+        <input type="number" placeholder="Enter Amount" id="amount" name="amount"/>
+    </div>
+    <h4>Income <Source></Source></h4>
+    <div class="input-box">
+        <i class="fa-solid fa-briefcase"></i>
+        <input type="text" placeholder="Salary / Freelancing / Businees" id="category" name="category"/>
+    </div>
+    <h4>Date</h4>
+    <div class="input-box">
+        <i class="fa-regular fa-calendar"></i>
+        <input type="date" id="date" name="date"/>
+    </div>
+    <button type="submit"><i class="fa-solid fa-plus"></i>Add Income</button>
+    <div class="line"></div>
+    <a href="/dashboard" class="back-home"><i class="fa-solid fa-arrow-left"></i>Back to Dashboard</a>
+</form>
+<script src="{{ url_for('static',filename='income.js')}}"></script>
+</body>
+</html>

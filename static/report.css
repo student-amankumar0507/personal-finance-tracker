@@ -1,0 +1,167 @@
+*{
+    margin: 0px;
+    margin-top: -0px;
+    font-family: arial;
+}
+body{
+    background-image: url(images/background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.navbar{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(1, 1, 12);
+    padding-left: 30px;
+    box-sizing: border-box;
+}
+.navigation{
+    color: white;
+    font-size: 25px;
+    float: left;
+    padding-top: 10px;
+    box-sizing: border-box;
+}
+.navigation a{
+    color: rgb(72 , 111 , 196);
+}
+.navigation i{
+    color: rgb(72 , 111 , 196);
+    font-size: 30px;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+.navigation-bar{
+    float: left;
+    padding-left: 630px;
+    padding-top: 15px;
+    box-sizing: border-box;
+}
+.navigation-bar a{
+    padding-right: 15px;
+    padding-left: 10px;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+.navigation-bar a i{
+    font-size: 20px;
+}
+h1{
+    color: white;
+    padding-left: 600px;
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+h1 i{
+    color: rgb(72 , 111 , 196);
+    padding-right:30px;
+    box-sizing: border-box;
+}
+h3{
+    color: rgba(255, 255, 255, 0.49);
+    padding-left: 570px;
+    padding-top: 10px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+.report-card{
+    height: 70px;
+    width: 300px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    gap: 25px;
+    float: left;
+    margin-left: 200px;
+    margin-right: -100px;
+    margin-bottom: 30px;
+}
+.report-card i{
+    color: white;
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    padding: 17px;
+    box-sizing: border-box;
+}
+.report-card p{
+    color: black;
+}
+.income-card{
+    color: green;
+}
+.expense-card{
+    color: red;
+}
+.balance-card{
+    color: rgb(72 , 111 , 196);
+}
+.report-section{
+    min-height: 500px;
+    width: 72%;
+    background: white;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    margin-left: 200px;
+    float: left;
+}
+.report-section h2{
+    margin-bottom: 20px;
+}
+.report-section table{
+    width: 100%;
+}
+.report-section th{
+    background: rgb(72 , 111 , 196);
+    color: white;
+    padding: 14px;
+    text-align:left ;
+    box-sizing: border-box;
+    border-radius: 3px;
+}
+.report-section td{
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 3px;
+    border: 1px solid rgba(0, 0, 0, 0.177);
+}
+.report-section tr:hover{
+    background: rgba(12, 10, 10, 0.297);
+}
+.income{
+    color: green;
+    font-weight:bold;
+}
+.expense{
+    color: red;
+    font-weight: bold;
+}
+.saving{
+    color: rgb(72 , 111 , 196);
+    font-weight: bold;
+}
+.category-list{
+    flex-direction: column;
+    gap: 2px;
+    display: flex;
+}
+.category{
+    display: flex;
+    justify-content: space-between;
+    padding:10px 18px;
+    box-sizing: border-box;
+    background-color: rgba(255, 255, 255, 0.91);
+    float: left;
+    border: 1px solid rgba(0, 0, 0, 0.136);
+    border-radius: 5px;
+}
+.category:hover{
+    background-color: rgba(12, 10, 10, 0.297);
+}

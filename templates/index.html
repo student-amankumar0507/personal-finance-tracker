@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Finance Tracker</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="{{ url_for('static',filename='index.css')}}"/>
+    
+</head>
+<body>
+    <div class="navbar">
+        <div class="navigation"><i class="fa-solid fa-folder-open"></i>Finance Tracker</div>
+        <div class="navigation-bar">
+            <a href="/index">Home</a>
+            <a href="/login">Login</a>
+            <a href="/dashboard">Dashboard</a>
+        </div>    
+    </div>
+    <div class="menu"><h1>Personal Finance Tracker</h1>
+    <div class="menu-bar"></div>
+    <pre>Track your income,expenses and saving easily.<br>         Manage your money in a smart way.</pre>
+    <a href="/register"><button>Get Started<i class="fa-solid fa-arrow-right"></i></button></a>
+    </div>
+    <div class="footer">&copy; 2026 Personal Finance Tracker | Made by Aman Kumar</div>
+</body>
+</html>

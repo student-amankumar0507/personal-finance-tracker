@@ -1,0 +1,93 @@
+*{
+    margin: 0px;
+    margin-top: -0px;
+    font-family: arial;
+}
+body{
+    background:url(images/background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+form{
+    height: 600px;
+    width: 400px;
+    background-color: rgba(255,255,255,0.1);
+    margin: 7% 35%;
+    padding: 15px 25px;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+form i{
+    color:  rgb(41, 100, 225);
+    padding-left: 170px;
+    box-sizing: border-box;
+    font-size: 40px;
+
+}
+form p{
+    color:  rgb(41, 100, 225);
+    padding-left: 110px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+    font-size: 25px;
+    margin-top: 10px;
+}
+h5{
+    color: rgba(255, 255, 255, 0.407);
+    padding-left: 70px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+}
+h4{
+    color: white;
+    margin-bottom: 10px;
+}
+.input-box{
+    height: 50px;
+    width: 350px;
+    float: left;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+input{
+    height: 40px;
+    width: 300px;
+    color: white;
+    background-color: transparent;
+    border: none;
+    padding: 15px;
+    margin-left: 15px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+.input-box i{
+    font-size: 20px;
+    color: white;
+    padding: 15px;
+    box-sizing: border-box;
+}
+button{
+    height: 50px;
+    width: 350px;
+    color: white;
+    background: blue;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    margin-bottom: 10px;
+    float: left;
+    cursor: pointer;
+}
+.line{
+    height: 1px;
+    width: 350px;
+    float: left;
+    background-color: rgba(255, 255, 255, 0.186);
+    margin-bottom: 15px;
+}
+h5 a{
+    color: rgb(69, 69, 176);
+    padding-left: 10px;
+    box-sizing: border-box;
+}

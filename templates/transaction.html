@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="{{url_for('static',filename='transaction.css')}}"/>
+    <title>Personal Finance Tracker</title>
+</head>
+<body>
+    <div class="navbar">
+        <div class="navigation"><i class="fa-solid fa-building-columns"></i>Finance<a>Tracker</a></div>
+        <div class="navigation-bar">
+            <a href="/dashboard"><i class="fa-solid fa-home" style="color: rgb(39, 39, 208); padding-right: 20px; box-sizing: border-box;"></i>Dashboard</a>
+            <a href="/income"><i class="fa-solid fa-arrow-trend-up" style="color: green; padding-right: 20px; box-sizing: border-box;"></i>Income</a>
+            <a href="/expense"><i class="fa-solid fa-arrow-trend-down" style="color: red; padding-right: 20px; box-sizing: border-box;"></i>Expense</a>
+            <a href="/transaction"><i class="fa-solid fa-clock-rotate-left" style="color: rgba(255, 255, 0, 0.619); padding-right: 20px; box-sizing: border-box;"></i>History</a>
+            <a href="/report"><i class="fa-solid fa-chart-simple" style="color: rgba(0, 225, 255, 0.619); padding-right: 20px; box-sizing: border-box;"></i>Report</a>
+            <a href="/index"><i class="fa-solid fa-right-from-bracket" style="color: orange; padding-right: 20px; box-sizing: border-box;"></i>Logout</a>
+        </div>
+    </div>
+    <div class="transaction-container">
+        <h1><i class="fa-solid fa-receipt"></i>Transaction History</h1>
+        <div class="table">
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" placeholder="search Transaction..." id="searchInput"/></div>
+            <table id="transactionTable" border="1" cellpadding="10">
+                <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Type</th>
+                    <th>Category</th>
+                    <th>Amount</th>
+                    <th>Action</th>
+                </tr>
+                </thead>
+                <tbody id="transactionBody">
+                    {% for transaction in transactions %}
+                    <tr data-id="{{ transaction['id']}}">
+                        <td>{{ transaction["date"] }}</td>
+                        <td class="{{ transaction['type'] }}">{{ transaction["type"] }}</td>
+                        <td>{{ transaction["category"] }}</td>
+                        <td>₹{{ transaction["amount"] }}</td>
+                        <td><button class="delete-btn" onclick="deleteTransaction(this)"><i class="fa-solid fa-trash-can"></i>Delete</button></td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="{{ url_for('static',filename='transaction.js')}}"></script>
+</body>
+</html>

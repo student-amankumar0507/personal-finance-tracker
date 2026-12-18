@@ -1,0 +1,150 @@
+*{
+    margin: 0px;
+    margin-top: -0px;
+    font-family: arial;
+}
+body{
+    background-image:url(images/background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.navbar{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(1, 1, 12);
+    padding-left: 30px;
+    box-sizing: border-box;
+}
+.navigation{
+    color: white;
+    font-size: 25px;
+    float: left;
+    padding-top: 10px;
+    box-sizing: border-box;
+}
+.navigation a{
+    color: rgb(72 , 111 , 196);
+}
+.navigation i{
+    color: rgb(72 , 111 , 196);
+    font-size: 30px;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+.navigation-bar{
+    float: left;
+    padding-left: 630px;
+    padding-top: 15px;
+    box-sizing: border-box;
+}
+.navigation-bar a{
+    padding-right: 15px;
+    padding-left: 10px;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+.navigation-bar a i{
+    font-size: 20px;
+}
+h1{
+    color: white;
+    padding-left: 40%;
+    padding-top: 30px;
+    margin-bottom: 30px;
+    box-sizing: border-box;
+}
+h1 i{
+    padding-right: 30px;
+    box-sizing: border-box;
+}
+.table{
+    max-height: 600px;
+    width: 80%;
+    float: left;
+    background-color: rgb(249, 249, 252);
+    padding:15px;
+    box-sizing: border-box;
+    margin-left: 10%;
+    border-radius: 10px;
+    overflow-y: auto;
+}
+.search{
+    height: 50px;
+    width: 99%;
+    background-color: blue;
+    float: left;
+    color: white;
+    padding-left: 20px;
+    padding-top: 5px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    border: 2px solid rgba(23, 2, 2, 0.478);
+    border-radius:5px ;
+}
+input{
+    height: 40px;
+    width: 97%;
+    background:transparent;
+    border: none;
+    font-size: 15px;
+    color: white;
+}
+input::placeholder{
+    border: none;
+    color: white;
+}
+#transactionTable{
+    height: 50px;
+    width: 99%;
+    background-color: transparent;
+    border: 2px solid rgba(134, 23, 23, 0.442);
+    border-radius: 5px;
+}
+th{
+    text-align: left;
+    padding: 15px;
+    box-sizing: border-box;
+}
+tr:hover{
+    background-color: rgba(153, 142, 142, 0.442);
+}
+td{
+    padding: 15px;
+    border-bottom:1px solid rgba(48, 2, 2, 0.258) ;
+    box-sizing: border-box;
+}
+td button{
+    height: 40px;
+    width: 100px;
+    background-color: rgb(185, 30, 30);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+td button i{
+    padding-right: 10px;
+    box-sizing: border-box;
+}
+.income{
+    height:50px;
+    width: 90px;
+    color: darkgreen;
+    background-color: rgba(78, 158, 78, 0.2);
+    font-weight: bold;
+    margin-top: 7px;
+    border-radius:5px;
+    border: 1px solid rgba(0, 128, 0, 0.397);
+}
+.expense{
+    height:50px;
+    width: 90px;
+    color: rgb(185, 30, 30);
+    background-color: rgba(233, 71, 63, 0.2);
+    font-weight: bold;
+    margin-top: 7px;
+    border-radius:5px;
+    border: 1px solid rgba(187, 56, 56, 0.764);
+}

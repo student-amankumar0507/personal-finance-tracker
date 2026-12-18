@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="{{ url_for('static',filename='report.css')}}"/>
+    <title>Personal Finance Tracker</title>
+</head>
+<body>
+    <!--start navigation bar-->
+    <div class="navbar">
+        <div class="navigation"><i class="fa-solid fa-building-columns"></i>Finance<a>Tracker</a></div>
+        <div class="navigation-bar">
+            <a href="/dashboard"><i class="fa-solid fa-home" style="color: rgb(39, 39, 208); padding-right: 20px; box-sizing: border-box;"></i>Dashboard</a>
+            <a href="/income"><i class="fa-solid fa-arrow-trend-up" style="color: green; padding-right: 20px; box-sizing: border-box;"></i>Income</a>
+            <a href="/expense"><i class="fa-solid fa-arrow-trend-down" style="color: red; padding-right: 20px; box-sizing: border-box;"></i>Expense</a>
+            <a href="/transaction"><i class="fa-solid fa-clock-rotate-left" style="color: rgba(255, 255, 0, 0.619); padding-right: 20px; box-sizing: border-box;"></i>History</a>
+            <a href="/report"><i class="fa-solid fa-chart-simple" style="color: rgba(0, 225, 255, 0.619); padding-right: 20px; box-sizing: border-box;"></i>Report</a>
+            <a href="/logout"><i class="fa-solid fa-right-from-bracket" style="color: orange; padding-right: 20px; box-sizing: border-box;"></i>Logout</a>
+        </div>
+    </div>
+    <!--end navigation bar-->
+    <h1><i class="fa-solid fa-chart-pie"></i>Finance Report</h1>
+    <h3>Check your income, expense and savings</h3>
+    <!--start summary card-->
+    <div class="summary-card">
+        <div class="report-card income-card">
+            <i class="fa-solid fa-arrow-down" style="background-color: green;"></i>
+            <div>
+                <p>Total Income</p>
+                <h2>₹{{ total_income}}</h2>
+            </div>
+        </div>
+        <div class="report-card expense-card">
+            <i class="fa-solid fa-arrow-up" style="background-color: red;"></i>
+            <div>
+                <p>Total Expense</p>
+                <h2>₹{{total_expense}}</h2>
+            </div>
+        </div>
+        <div class="report-card balance-card">
+            <i class="fa-solid fa-credit-card" style="background-color: rgb(39, 39, 208);"></i>
+            <div>
+                <p>Total Saving</p>
+                <h2>₹{{ balance }}</h2>
+            </div>
+        </div>
+    </div>
+    <!--end summary card-->
+    <!--monthly report-->
+    <div class="report-section">
+        <h2>Monthly Report</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Month</th>
+                    <th>Income</th>
+                    <th>Expense</th>
+                    <th>Saving</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for month in monthly_result %}
+                <tr>
+                    <td>{{ month["month"]}}</td>
+                    <td class="income" >
+                        ₹{{month["income"]}}
+                    </td>
+                    <td class="expense">
+                        ₹{{month["expense"]}}
+                    </td>
+                    <td class="saving" >
+                        ₹{{month["income"] - month["expense"]}}
+                    </td>
+                </tr>
+                {% endfor%}
+            </tbody>
+        </table>
+    <!--end monthly report-->
+    <!--start Expense-->
+    <div class="report">
+        <h2>Expense Categoties</h2>
+        <div class="category-list">
+            {% for category in category_result %}
+            <div class="category">
+                <span>{{category["category"]}}</span>
+                <strong>₹{{category["total"]}}</strong>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    <!--end Expense-->
+</body>
+</html>
