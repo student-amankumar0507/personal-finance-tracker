@@ -4,7 +4,9 @@ A user-friendly web application built to manage personal finances, track income,
 
 🌟 About The Project
 Personal Finance Tracker is a web-based financial management application developed using Python Flask, SQLite, HTML, CSS, and JavaScript.
+
 It helps users manage their daily financial activities and understand their income and expenses through a simple dashboard.
+
 ✨ Features
 👤 User Registration & Login
 🔐 User Authentication
@@ -16,23 +18,19 @@ It helps users manage their daily financial activities and understand their inco
 💰 Available Balance Calculation
 📊 Dashboard Overview
 🗂️ User-specific Financial Records
+
 🛠️ Technologies Used
-Technology
-Purpose
-🐍 Python
-Backend Development
-⚡ Flask
-Web Framework
-🗄️ SQLite
-Database Management
-🌐 HTML5
-Web Structure
-🎨 CSS3
-Styling & Design
-⚙️ JavaScript
-Frontend Functionality
-🐙 Git & GitHub
-Version Control
+______________________
+
+Technology            Purpose
+🐍 Python       |    Backend Development
+⚡ Flask        |    Web Framework
+🗄️ SQLite       |    Database Management
+🌐 HTML         |    Web Structure
+🎨 CSS3         |    Styling & Design
+⚙️ JavaScript   |    Frontend Functionality
+🐙 Git & GitHub |    Version Control
+
 📂 Project Structure
 Personal-Finance-Tracker/
 │
