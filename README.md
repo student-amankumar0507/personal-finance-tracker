@@ -35,41 +35,72 @@ Technology            Purpose
 📂 Project Structure
 
 Personal-Finance-Tracker/
+
 │
 ├── 📁 static/
 
 │   ├── 📁 images/
 
 │   ├── 📄 dashboard.css
+
 │   ├── 📄 income.css
+
 │   ├── 📄 expense.css
+
 │   └── 📄 transaction.js
+
 │
+
 ├── 📁 templates/
+
 │   ├── 📄 dashboard.html
+
 │   ├── 📄 income.html
+
 │   ├── 📄 expense.html
+
 │   ├── 📄 login.html
+
 │   ├── 📄 register.html
+
 │   └── 📄 report.html
+
 │
+
 ├── 🐍 app.py
+
 ├── 🚫 .gitignore
+
 └── 📖 README.md
+
 ⚙️ Installation & Setup
+
 1️⃣ Clone the Repository
+
 git clone https://github.com/student-amankumar0507/personal-finance-tracker.git
+
 2️⃣ Open Project Folder
+
 cd personal-finance-tracker
+
 3️⃣ Install Flask
+
 pip install flask
+
 4️⃣ Run the Application
+
 python app.py
+
 5️⃣ Open in Browser
+
 http://127.0.0.1:5000/
+
 🎯 Project Objective
+
 The main objective of this project is to provide a simple and efficient platform where users can manage their personal finances, track income and expenses, and monitor their available balance.
+
 👨‍💻 Developer
+
 Aman Kumar
 🎓 Computer Science Student
 🐙 GitHub: student-amankumar0507
