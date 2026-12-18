@@ -102,8 +102,13 @@ The main objective of this project is to provide a simple and efficient platform
 👨‍💻 Developer
 
 Aman Kumar
+
 🎓 Computer Science Student
+
 🐙 GitHub: student-amankumar0507
+
 ⭐ Support
+
 If you find this project useful, don't forget to give it a ⭐ on GitHub!
+
 Made with ❤️ using Python Flask
