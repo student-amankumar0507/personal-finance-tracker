@@ -91,3 +91,111 @@ h5 a{
     padding-left: 10px;
     box-sizing: border-box;
 }
+
+/* ==============================
+   REGISTER RESPONSIVE DESIGN
+   ============================== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        min-height: 100vh;
+        background-position: center;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px 12px;
+        box-sizing: border-box;
+    }
+
+    .registerForm {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        min-height: 600px;
+        margin: 0 auto;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .registerForm > i {
+        display: block;
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .registerForm p {
+        padding-left: 0;
+        text-align: center;
+        font-size: 23px;
+    }
+
+    .registerForm h5 {
+        padding-left: 0;
+        text-align: center;
+        font-size: 13px;
+    }
+
+    .registerForm h4 {
+        font-size: 15px;
+    }
+
+    .input-box {
+        width: 100%;
+        height: 50px;
+        float: none;
+        display: flex;
+        align-items: center;
+    }
+
+    .input-box i {
+        padding: 12px;
+        font-size: 17px;
+    }
+
+    .input-box input {
+        width: 100%;
+        min-width: 0;
+        margin-left: 0;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .registerForm button {
+        width: 100%;
+        height: 48px;
+        float: none;
+        margin-top: 5px;
+    }
+
+    .registerForm .line {
+        width: 100%;
+        float: none;
+    }
+}
+
+/* Small Mobile Screens */
+
+@media screen and (max-width: 380px) {
+
+    .registerForm {
+        padding: 15px;
+    }
+
+    .registerForm p {
+        font-size: 21px;
+    }
+
+    .registerForm h5 {
+        font-size: 12px;
+    }
+
+    .input-box input {
+        font-size: 13px;
+    }
+
+    .registerForm button {
+        font-size: 14px;
+    }
+}
