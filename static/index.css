@@ -91,95 +91,129 @@ button i{
     box-sizing: border-box;
 }
 
-*{
-    margin: 0px;
-    margin-top: -0px;
-    font-family: Arial;
+/* ==============================
+   RESPONSIVE DESIGN
+   ============================== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        background-position: center;
+        background-size: cover;
+        min-height: 100vh;
+    }
+
+    .navbar {
+        height: auto;
+        min-height: 60px;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .navigation {
+        width: 100%;
+        height: auto;
+        float: none;
+        padding-left: 0;
+        text-align: center;
+        font-size: 24px;
+    }
+
+    .navigation-bar {
+        width: 100%;
+        height: auto;
+        float: none;
+        padding: 5px 0;
+        text-align: center;
+    }
+
+    .navigation-bar a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .menu {
+        width: 100%;
+        height: auto;
+        min-height: 65vh;
+        float: none;
+        padding: 100px 15px;
+        text-align: center;
+    }
+
+    .menu h1 {
+        font-size: 32px;
+        margin: 0 0 15px 0;
+    }
+
+    .menu-bar {
+        margin: 0 auto 20px auto;
+    }
+
+    .menu pre {
+        font-size: 15px;
+        margin: 0 0 25px 0;
+        line-height: 25px;
+        white-space: pre-wrap;
+    }
+
+    button {
+        width: 200px;
+        height: 45px;
+        font-size: 17px;
+        margin: 0;
+    }
+
+    button i {
+        margin-left: 15px;
+    }
+
+    .footer {
+        width: 100%;
+        height: auto;
+        min-height: 50px;
+        float: none;
+        padding: 15px 10px;
+        text-align: center;
+        font-size: 13px;
+    }
 }
-body{
-    background-image:url(images/background.jpeg) ;
-    background-repeat: no-repeat;
-    background-size: cover;
-}
-.navbar{
-    height: 50px;
-    width: 100%;
-    padding: 10px;
-    box-sizing: border-box;
-    background-color: rgb(7, 7, 51);
-}
-.navigation{
-    height: 50px;
-    width: 50%;
-    float: left;
-    padding-left: 50px;
-    box-sizing: border-box;
-    color:rgb(72 , 111 , 196) ;
-    font-size: 30px;
-}
-.navigation-bar{
-    height: 50px;
-    width: 50%;
-    float: left;
-    list-style: none;
-    padding-left: 450px;
-    box-sizing: border-box;
-    padding-top: 8px;
-}
-.navigation-bar a{
-    text-decoration: none;
-    color: white;
-    padding-right: 30px;
-    box-sizing: border-box;
-}
-.menu{
-    height: 718px;
-    width: 100%;
-    float: left;
-    padding: 15%;
-    box-sizing:border-box;
-}
-.menu h1{
-    font-size: 50px;
-    color: white;
-    margin-left:250px;
-    margin-bottom: 10px;
-}
-.menu-bar{
-    height: 5px;
-    width:70px;
-    background-color: rgb(72 , 111 , 196);
-    margin-left: 500px;
-    border-radius: 5px;
-    margin-bottom: 20px;
-}
-.menu pre{
-    font-size: 20px;
-    color: white;
-    margin-left: 300px;
-    line-height:30px;
-    margin-bottom: 25px;
-}
-button{
-    height: 50px;
-    width: 250px;
-    background-color: rgb(72 , 111 , 196);
-    color: white;
-    font-size: 20px;
-    border-radius: 50px;
-    border: none;
-    margin-left: 400px;
-    cursor: pointer;
-}
-button i{
-    margin-left: 30px;
-}
-.footer{
-    height: 50px;
-    width: 100%;
-    float: left;
-    background-color: rgb(7, 7, 51);
-    color: white;
-    padding: 20px 550px;
-    box-sizing: border-box;
+
+/* Small Mobile Screens */
+
+@media screen and (max-width: 480px) {
+
+    .navigation {
+        font-size: 21px;
+    }
+
+    .navigation-bar a {
+        padding: 6px;
+        font-size: 13px;
+    }
+
+    .menu {
+        padding: 90px 12px;
+    }
+
+    .menu h1 {
+        font-size: 27px;
+    }
+
+    .menu pre {
+        font-size: 13px;
+        line-height: 23px;
+    }
+
+    button {
+        width: 180px;
+        font-size: 15px;
+    }
+
+    .footer {
+        font-size: 12px;
+    }
 }
