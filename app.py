@@ -323,6 +323,10 @@ ORDER BY total DESC
         category_result=category_result
     )
 
+@app.route("/")
+def home():
+    return redirect("/login")
+
 @app.route("/index")
 def index():
     return render_template("index.html")
@@ -334,6 +338,7 @@ def logout():
     return redirect("/index")
 # ---- RUN APP ---
 
+create_table()
+
 if __name__ == "__main__":
-    create_table()
     app.run(debug=True)
