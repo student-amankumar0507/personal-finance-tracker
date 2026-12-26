@@ -90,3 +90,96 @@ button i{
     padding: 20px 550px;
     box-sizing: border-box;
 }
+
+*{
+    margin: 0px;
+    margin-top: -0px;
+    font-family: Arial;
+}
+body{
+    background-image:url(images/background.jpeg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.navbar{
+    height: 50px;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: rgb(7, 7, 51);
+}
+.navigation{
+    height: 50px;
+    width: 50%;
+    float: left;
+    padding-left: 50px;
+    box-sizing: border-box;
+    color:rgb(72 , 111 , 196) ;
+    font-size: 30px;
+}
+.navigation-bar{
+    height: 50px;
+    width: 50%;
+    float: left;
+    list-style: none;
+    padding-left: 450px;
+    box-sizing: border-box;
+    padding-top: 8px;
+}
+.navigation-bar a{
+    text-decoration: none;
+    color: white;
+    padding-right: 30px;
+    box-sizing: border-box;
+}
+.menu{
+    height: 718px;
+    width: 100%;
+    float: left;
+    padding: 15%;
+    box-sizing:border-box;
+}
+.menu h1{
+    font-size: 50px;
+    color: white;
+    margin-left:250px;
+    margin-bottom: 10px;
+}
+.menu-bar{
+    height: 5px;
+    width:70px;
+    background-color: rgb(72 , 111 , 196);
+    margin-left: 500px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+.menu pre{
+    font-size: 20px;
+    color: white;
+    margin-left: 300px;
+    line-height:30px;
+    margin-bottom: 25px;
+}
+button{
+    height: 50px;
+    width: 250px;
+    background-color: rgb(72 , 111 , 196);
+    color: white;
+    font-size: 20px;
+    border-radius: 50px;
+    border: none;
+    margin-left: 400px;
+    cursor: pointer;
+}
+button i{
+    margin-left: 30px;
+}
+.footer{
+    height: 50px;
+    width: 100%;
+    float: left;
+    background-color: rgb(7, 7, 51);
+    color: white;
+    padding: 20px 550px;
+    box-sizing: border-box;
+}
