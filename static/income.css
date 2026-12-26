@@ -96,3 +96,95 @@ button i{
     padding-right: 30px;
     box-sizing: border-box;
 }
+
+
+/* ==============================
+   INCOME RESPONSIVE DESIGN
+   ============================== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        min-height: 100vh;
+        background-position: center;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px 12px;
+        box-sizing: border-box;
+    }
+
+    #incomeForm {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        min-height: 500px;
+        margin: 0 auto;
+        padding: 25px 20px;
+        box-sizing: border-box;
+    }
+
+    #incomeForm > p {
+        padding-left: 0;
+        text-align: center;
+        font-size: 26px;
+    }
+
+    #incomeForm .line {
+        width: 100%;
+        float: none;
+    }
+
+    #incomeForm h4 {
+        font-size: 15px;
+    }
+
+    #incomeForm .input-box {
+        width: 100%;
+        height: 50px;
+        float: none;
+        display: flex;
+        align-items: center;
+        padding: 8px 10px;
+        box-sizing: border-box;
+    }
+
+    #incomeForm input {
+        width: 100%;
+        min-width: 0;
+        font-size: 14px;
+    }
+
+    #incomeForm button {
+        width: 100%;
+        height: 48px;
+        font-size: 14px;
+    }
+
+    #incomeForm .back-home {
+        display: block;
+        padding-left: 0;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    #incomeForm .back-home i {
+        padding-right: 10px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+
+    #incomeForm {
+        padding: 20px 15px;
+    }
+
+    #incomeForm > p {
+        font-size: 23px;
+    }
+
+    #incomeForm input {
+        font-size: 13px;
+    }
+}
