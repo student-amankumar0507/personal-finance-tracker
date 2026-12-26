@@ -92,3 +92,95 @@ button i{
     padding-right: 30px;
     box-sizing: border-box;
 }
+
+
+/* ==============================
+   EXPENSE RESPONSIVE DESIGN
+   ============================== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        min-height: 100vh;
+        background-position: center;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px 12px;
+        box-sizing: border-box;
+    }
+
+    #expenseForm {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        min-height: 520px;
+        margin: 0 auto;
+        padding: 25px 20px;
+        box-sizing: border-box;
+    }
+
+    #expenseForm h1 {
+        padding-left: 0;
+        text-align: center;
+        font-size: 25px;
+    }
+
+    #expenseForm .line {
+        width: 100%;
+        float: none;
+    }
+
+    #expenseForm h4 {
+        font-size: 15px;
+    }
+
+    #expenseForm .input-box {
+        width: 100%;
+        height: 50px;
+        float: none;
+        display: flex;
+        align-items: center;
+        padding: 8px 10px;
+        box-sizing: border-box;
+    }
+
+    #expenseForm input {
+        width: 100%;
+        min-width: 0;
+        font-size: 14px;
+    }
+
+    #expenseForm button {
+        width: 100%;
+        height: 48px;
+        font-size: 14px;
+    }
+
+    #expenseForm .back-home {
+        display: block;
+        padding-left: 0;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    #expenseForm .back-home i {
+        padding-right: 10px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+
+    #expenseForm {
+        padding: 20px 15px;
+    }
+
+    #expenseForm h1 {
+        font-size: 22px;
+    }
+
+    #expenseForm input {
+        font-size: 13px;
+    }
+}
