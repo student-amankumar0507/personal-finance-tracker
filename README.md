@@ -93,7 +93,7 @@ python app.py
 
 5️⃣ Open in Browser
 
-http://127.0.0.1:5000/index
+https://personal-finance-tracker-89vr.onrender.com
 
 🎯 Project Objective
 
