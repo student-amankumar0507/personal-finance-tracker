@@ -325,7 +325,7 @@ ORDER BY total DESC
 
 @app.route("/")
 def home():
-    return redirect("/login")
+    return render_template("/index.html")
 
 @app.route("/index")
 def index():
