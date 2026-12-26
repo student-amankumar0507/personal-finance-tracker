@@ -148,3 +148,149 @@ td button i{
     border-radius:5px;
     border: 1px solid rgba(187, 56, 56, 0.764);
 }
+
+/* ============================= */
+/* Transaction Mobile Responsive */
+/* ============================= */
+
+@media (max-width: 768px){
+
+    body{
+        background-size: cover;
+        background-position: center;
+        min-height: 100vh;
+    }
+
+    .navbar{
+        height: auto;
+        width: 100%;
+        padding: 12px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navigation{
+        float: none;
+        padding-top: 5px;
+        font-size: 23px;
+        text-align: center;
+    }
+
+    .navigation-bar{
+        float: none;
+        padding: 15px 0 5px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .navigation-bar a{
+        padding: 5px;
+        font-size: 13px;
+    }
+
+    .navigation-bar a i{
+        padding-right: 5px !important;
+        font-size: 15px;
+    }
+
+    .transaction-container{
+        width: 100%;
+        padding: 0 10px;
+        box-sizing: border-box;
+    }
+
+    h1{
+        padding: 25px 0;
+        margin-bottom: 10px;
+        text-align: center;
+        font-size: 23px;
+    }
+
+    h1 i{
+        padding-right: 10px;
+    }
+
+    .table{
+        width: 100%;
+        max-height: 600px;
+        float: none;
+        margin: 0;
+        padding: 10px;
+        overflow-x: auto;
+        overflow-y: auto;
+    }
+
+    .search{
+        width: 100%;
+        float: none;
+        padding-left: 12px;
+    }
+
+    input{
+        width: 90%;
+        font-size: 14px;
+    }
+
+    #transactionTable{
+        width: 100%;
+        min-width: 600px;
+        border-collapse: collapse;
+    }
+
+    th{
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    td{
+        padding: 12px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    td button{
+        width: 90px;
+        height: 35px;
+        font-size: 12px;
+    }
+
+    .income,
+    .expense{
+        height: 35px;
+        width: 80px;
+        margin-top: 0;
+    }
+}
+
+
+/* Small Mobile Screens */
+
+@media (max-width: 380px){
+
+    .navigation{
+        font-size: 20px;
+    }
+
+    .navigation-bar{
+        gap: 8px;
+    }
+
+    .navigation-bar a{
+        font-size: 12px;
+    }
+
+    h1{
+        font-size: 20px;
+    }
+
+    .table{
+        padding: 7px;
+    }
+
+    input{
+        width: 85%;
+    }
+}
